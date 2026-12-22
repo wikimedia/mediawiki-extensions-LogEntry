@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"logentry-append": "شامل کرو",
+	"logentry-parserhook-desc": "ایہہ ٹیگ ایکسٹینشن لاگ صفحاں تے شامل کرݨ/پہلے لاوݨ کیتے فارم ݙیندی ہے",
+	"logentry-specialpage-desc": "ایہہ ٹیگ ایکسٹینشن لاگ صفحاں تے شامل کرݨ کیتے پروسیسنگ ݙیندی ہے",
+	"logentry": "لاگ اندراج",
+	"logentry-invalidpage": "غلط صفحہ: $1",
+	"logentry-invalidtoken": "غلط ٹوکن"
+}
